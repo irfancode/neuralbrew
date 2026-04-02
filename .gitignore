@@ -1,0 +1,19 @@
+# .gitignore for neuralbrew
+
+# OS files
+.DS_Store
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/

@@ -1,0 +1,10 @@
+name: Install Script CI
+on: [push, pull_request]
+
+jobs:
+  syntax-check:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check bash syntax
+        run: bash -n install.sh
